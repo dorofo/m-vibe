@@ -1,13 +1,13 @@
 <p align="center">
-ВНИМАНИЕ!!! Из-за ограничений MAX с 09.12.2026 наблюдаются проблемы с подключением! Скачивайте из официального Telegram-канала (ниже) фикс 4.1.3, если у вас не работает мод</p>
+ВНИМАНИЕ!!! С 09.12.2026 наблюдаются проблемы с подключением! Скачивайте из официального Telegram-канала (ниже) фикс 4.1.3, если у вас не работает приложение</p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/dorofo/max-vibe-assets/main/ic_launcher_max_vibe.png" width="120" alt="MaxVibe Icon">
+  <img src="https://raw.githubusercontent.com/dorofo/max-vibe-assets/main/ic_launcher_m_vibe.png" width="120" alt="M.Vibe Icon">
 </p>
 
-<h1 align="center">MaxVibe 4.1.3</h1>
+<h1 align="center">M.Vibe 4.1.3</h1>
 
 <p align="center">
-  <strong>Мод на мессенджер MAX</strong> · Android APK<br>
+  <strong>Модифицированный мессенджер</strong> · Android APK<br>
   Приватность, антиудаление, маскировка — без лишней телеметрии
 </p>
 
@@ -25,9 +25,9 @@
 
 ---
 
-## 🇷🇺 Модифицированный мессенджер MAX
+## 🇷🇺 Модифицированный мессенджер
 
-**MaxVibe (Макс Вайб)** — неофициальный мод мессенджера **MAX** для Android: тише, умнее и с контролем над тем, что о тебе видно снаружи.
+**M.Vibe** — неофициальная модификация мессенджера для Android: тише, умнее и с контролем над тем, что о тебе видно снаружи.
 
 ### ✨ Что нового в 4.1.3
 
@@ -71,7 +71,7 @@
 | **PIN-код на чат** | Закройте отдельный диалог кодом |
 | **Антискрин** | Блокировка скриншотов и записи экрана на вашем устройстве |
 | **Защита ссылок** | Улучшенный сканер риска перед переходом по ссылке |
-| **Маскировка под MAX** | Внешне выглядит как оригинальный мессенджер |
+| **Маскировка** | Внешне выглядит как оригинальный мессенджер |
 
 Плюс мелкие правки интерфейса и стабильности.
 
@@ -93,9 +93,9 @@
 
 ---
 
-## 🇬🇧 Modified MAX Messenger
+## 🇬🇧 Modified Messenger
 
-**MaxVibe** is an unofficial **MAX Messenger** mod for Android: quieter presence, stronger privacy controls, and less telemetry noise.
+**M.Vibe** is an unofficial messenger mod for Android: quieter presence, stronger privacy controls, and less telemetry noise.
 
 ### ✨ What’s new in 4.1.3
 
@@ -127,7 +127,7 @@
 |---------|--------------|
 | **`@pic` & `@vid` bots** | Search images and videos right in the chat |
 | **Message translation** | Translate chats without leaving the app |
-| **Multi-account** | Up to 2 extra accounts in one MaxVibe install |
+| **Multi-account** | Up to 2 extra accounts in one M.Vibe install |
 | **Telegram send sound** | Telegram sound when sending messages |
 
 ### 🛡 Armor & disguise
@@ -139,7 +139,7 @@
 | **PIN on chat** | Lock a specific conversation with a code |
 | **Anti-screenshot** | Blocks screenshots and screen recording on your device |
 | **Link protection** | Improved risk scan before you open a link |
-| **Disguise as MAX** | Looks like the stock MAX messenger |
+| **Disguise** | Looks like the stock messenger |
 
 Plus small UI and stability tweaks.
 
