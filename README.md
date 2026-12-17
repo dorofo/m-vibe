@@ -1,8 +1,8 @@
 <p align="center">
 ВНИМАНИЕ!!! С 09.12.2026 наблюдаются проблемы с подключением! Скачивайте из официального Telegram-канала (ниже) фикс 4.1.3, если у вас не работает приложение</p>
-<p align="center">
+<!--<p align="center">
   <img src="https://raw.githubusercontent.com/dorofo/max-vibe-assets/main/ic_launcher_m_vibe.png" width="120" alt="M.Vibe Icon">
-</p>
+</p>-->
 
 <h1 align="center">M.Vibe 4.1.3</h1>
 
